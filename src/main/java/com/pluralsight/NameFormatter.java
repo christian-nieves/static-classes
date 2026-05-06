@@ -8,7 +8,7 @@ public class NameFormatter {
     private String lastName;
     private String suffix;
 
-    public NameFormatter(String prefix, String firstName, String middleName, String lastName, String suffix) {
+    public NameFormatter (String prefix, String firstName, String middleName, String lastName, String suffix) {
         this.prefix = prefix;
         this.firstName = firstName;
         this.middleName = middleName;
@@ -58,6 +58,6 @@ public class NameFormatter {
 
     @Override
     public String toString() {
-        return lastName + ", " + prefix + firstName + middleName + " ," + suffix;
+        return lastName + ", " + prefix + " " + firstName + " " + middleName + ", " + suffix;
     }
 }
